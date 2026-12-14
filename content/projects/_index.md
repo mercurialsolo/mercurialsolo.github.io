@@ -24,7 +24,7 @@ description: "Things I'm building and have built"
 | **augur-sdk** | Instrument any screenshot-grounded computer-use agent — local bundle writer plus Sentry-style DSN streaming | Python | 2026-05 | [GitHub](https://github.com/mercurialsolo/augur-sdk) · [Site](https://mercurialsolo.github.io/augur-sdk/) |
 | **claudectl** | Swarm orchestrator for claude code agents with a local brain that steers based on your preferences | Rust · ⭐ 206 | 2026-04 | [GitHub](https://github.com/mercurialsolo/claudectl) · [Site](https://mercurialsolo.github.io/claudectl/) |
 | **realstars** | Detect fake GitHub stars using CMU StarScout research — Chrome extension and Claude Code plugin | JavaScript · ⭐ 19 | 2026-04 | [GitHub](https://github.com/mercurialsolo/realstars) |
-| **mantis** | Unified perception-reasoning-action agent for computer use | Python · ⭐ 7 | 2026-04 | [GitHub](https://github.com/mercurialsolo/mantis) · [Site](https://mercurialsolo.github.io/mantis/) |
+| **mantis** | Unified perception-reasoning-action agent for computer use | Python · ⭐ 6 | 2026-04 | [GitHub](https://github.com/mercurialsolo/mantis) · [Site](https://mercurialsolo.github.io/mantis/) |
 | **claude-talk** | Give Claude Code agents a voice — macOS TTS announcements, notifications, and terminal focus switching | Shell | 2026-03 | [GitHub](https://github.com/mercurialsolo/claude-talk) |
 | **openhydra** | Lightweight, local OS for agents | Python · ⭐ 4 | 2026-02 | [GitHub](https://github.com/mercurialsolo/openhydra) |
 | **pitch-timer** | macOS menu bar timer with overlay display, global hotkeys, and network sync | Swift | 2026-01 | [GitHub](https://github.com/mercurialsolo/pitch-timer) |
